@@ -1,5 +1,10 @@
 [<< Back to home](https://github.com/jmpala/finisterra/wiki)
 
+The components are distributed on 3 groups:
+1. Server Only Components (SOC)
+2. Client Only Components (COC)
+3. Shared Components
+
 ## **Camera**
 * AOCamera
 * Focused
@@ -8,18 +13,18 @@
 * ConsoleMessage
 
 ## **Entity**
-* Clear
+* Clear (SOC)
 * Description
 * Index
 * Ref
 ## **Entity.Character**
 * Character
 ## **Entity.Character.Attributes**
-* Agility
+* Agility (COC)
 * Attribute
-* Charisma
-* Constitution
-* Intelligence
+* Charisma (COC)
+* Constitution (COC)
+* Intelligence (COC)
 * Strength
 ## **Entity.Character.Equipment**
 * Armor
@@ -27,50 +32,50 @@
 * Shield
 * Weapon
 ## **Entity.Character.Info**
-* Bag
-* CharHero
+* Bag (COC)
+* CharHero (COC)
 * Clan
-* Gold
+* Gold (COC)
 * Name
-* Spellbook
+* Spellbook (COC)
 ## **Entity.Character.Parts**
 * Body
 * Head
 ## **Entity.Character.States**
-* Buff
-* CanWrite
+* Buff (COC)
+* CanWrite (COC)
 * Heading
 * Immobile
-* Meditating
-* Navigation
-* Resting
-* Writing
+* Meditating (COC)
+* Navigating (COC)
+* Resting (COC)
+* Writing (COC)
 ## **Entity.Character.Status**
 * Criminal
 * GM
 * Health
-* Hit
-* Hungry
-* Level
+* Hit (COC)
+* Hungry (COC)
+* Level (COC)
 * Mana
-* Stamina
-* Thirst
+* Stamina (COC)
+* Thirst (COC)
 ## **Entity.Combat**
-* AttackPower
-* EvasionPower
+* AttackPower (COC)
+* EvasionPower (COC)
 ## **Entity.Npc**
-* AIMovement
-* Attackable
+* AIMovement (SOC)
+* Attackable (SOC)
 * Commerce
 * Domable
-* Hostile
+* Hostile (SOC)
 * Npc
-* OriginPos
-* Respawn
+* OriginPos (SOC)
+* Respawn (SOC)
 ## **Entity.World**
 * CombatMessage
 * Dialog
-* Foorprint
+* Footprint (SOC)
 * Ground
 * Object
 
@@ -92,8 +97,8 @@
 ## **Physics**
 * AOPhysics
 * AttackAnimation
-* AttackInterval
-* UseInterval
+* AttackInterval (SOC)
+* UseInterval (SOC)
 
 ## **Position**
 * WorldPos
