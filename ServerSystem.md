@@ -1,5 +1,3 @@
-[<< Back to Server Systems](https://github.com/jmpala/finisterra/wiki/Server---Systems)
-
 * ServerSystem manages the server side connections to and from the client with `sendTo()` and `received()`
 
 * On `ServerSystem()`, the system initialize the super class with an instance of NetworkDictionary and ServerStrategy
