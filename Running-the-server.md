@@ -1,5 +1,3 @@
-[<< Back to home](https://github.com/jmpala/finisterra/wiki)
-
 In order to run the server, we need to open the console on the base Dir of the project and run the command:
 
 `gradlew.bat server:run -x :shared:fluid`
