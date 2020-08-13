@@ -2,7 +2,7 @@
 
 * ClearSystem
 * ConfigurationSystem
-* ServerSystem
+* [ServerSystem](https://github.com/jmpala/finisterra/wiki/ServerSystem)
 * EntityJsonSerializer
 * UserSystem
 * AccountSystem
