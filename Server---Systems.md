@@ -1,7 +1,7 @@
 [<< Back to home](https://github.com/jmpala/finisterra/wiki)
 
 * [ClearSystem](https://github.com/jmpala/finisterra/wiki/ClearSystem)
-* ConfigurationSystem
+* [ConfigurationSystem](https://github.com/jmpala/finisterra/wiki/ConfigurationSystem)
 * [ServerSystem](https://github.com/jmpala/finisterra/wiki/ServerSystem)
 * EntityJsonSerializer
 * UserSystem
